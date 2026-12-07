@@ -36,13 +36,6 @@
         👑 <b>FroshyCorp</b> — <i>Founder & CEO</i><br/>
         Organización principal y marca matriz dedicada al desarrollo integral de software. Abarca soluciones tecnológicas modulares, herramientas web y un estudio independiente especializado en videojuegos y modding/plugins de alto rendimiento.
       </p>
-      <br/>
-      <p align="left">
-        🎨 <b>MialuStudio</b> — <i>CEO & Lead Deveoper</i><br/>
-        Estudio de Gestión de Series y eventos para minecraft
-        <b> MinemuHosting </b> partners
-      </p>
-    </td>
   </tr>
 </table>
 
